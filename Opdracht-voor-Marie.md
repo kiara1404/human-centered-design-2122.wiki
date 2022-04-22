@@ -28,6 +28,6 @@ Een van de belangrijkste punten die naar voren kwamen, is dat het creëren van s
 ### Bronnen
 [Cymatic Lighting](https://connectability.devpost.com/submissions/38464-cymatic-lighting-a-modern-visual-sound-system-for-deaf-hard-of-hearing)
 ![Visual sound effect in Fortnite](https://cdn1.dotesports.com/wp-content/uploads/2022/02/04044053/Screenshot-2022-01-27-193404.jpg)
-![Visual audio](https://manula.r.sizr.io/large/user/12518/img/audiospectrum-time.png)
-[](https://www.youtube.com/watch?v=ZD0fhCZFjj)
-[](https://www.youtube.com/watch?v=tfe479qL8hg)
+![Visual audio](https://manula.r.sizr.io/large/user/12518/img/audiospectrum-time.png)      
+[Andy Mineo - Hear My Heart](https://www.youtube.com/watch?v=ZD0fhCZFjj)     
+[Artist Christine Sun Kim Rewrites Closed Captions | Pop-Up Magazine](https://www.youtube.com/watch?v=tfe479qL8hg)
