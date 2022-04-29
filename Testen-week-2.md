@@ -18,3 +18,4 @@ Omdat ik specifiek voor Marie ontwerp. Ik heb haar geïnterviewd een houd rekeni
 * Het rekken van tekst voor intonatie was fijn en duidelijk.
 * Als iemand fluistert, beschrijf dan dit op een fluisterende toon gezegd wordt ( weer vooral als je het niet kan zien )
 * Het invliegen en transparantie aanpassen was niet duidelijk, dus kan ik achterwege laten.
+* Als er meerdere mensen in beeld zijn en het is net duidelijk wie wat zegt, de tekst bij de persoon plaatsen.
