@@ -1,5 +1,3 @@
-### User scenario
-
 #### Voor wie ontwerp ik?
 Ik ontwerp nieuwe soort closed captions voor Marie. Marie is Doof. Zij vertelde mij dat er met de enclosed captions die nu bestaan erg veel context mist en nuance verloren gaat.
 
