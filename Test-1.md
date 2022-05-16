@@ -1,5 +1,6 @@
+### Plan van aanpak
 Marie kwam op de eerste dag van het vak gelijk langs. Hierdoor had ik maar vier uur de tijd om te bedenken wat ik wilde doen. Ik heb toen besloten om deze 'test' meer te gebruiken als kenningsmaking. Ik heb toen wat onderzoek gedaan naar hoe men op dit moment geluid probeert te laten zien voor mensen die dit niet kunnen horen. 
-Ik ben erachter gekomen dat er `visual sound` bestaat. 
+Ik ben erachter gekomen dat er `visual sound` bestaat. Mijn eerste concept is ook hierop gebaseerd. 
 
 ### Gesprek met Marie
 Tijdens het gesprek met Marie vertelde zij dat ze platte tekst erg saai vond en dat er ook weinig emotie naar voren komt. Toen vertelde Justus dat er een boek, House of Leaves, bestaat waarin er heel erg met typografie gespeeld wordt. Hier haal ik dan ook mijn inspiratie uit. 
@@ -7,10 +8,15 @@ Hieronder zie je een bladzijde uit dit boek.
 ![](https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/hostedimages/1380396932i/765501._SX540_.jpg)    
 Een van de belangrijkste punten die naar voren kwamen, is dat het creëren van sfeer. Ook zei Marie dat de bestaande closed captions in uitzonderlijke gevallen, een goed sfeer beeld schetsen. 
 
-### Bevindingen
+### Bevindingen 
 * Emotie is erg belangrijk > hoe breng je dit over? Bijvoorbeeld CAPS voor geschreeuw, kleiner lettertype voor fluisteren etc.
 * Spelen met typografie en tempo. (cadans)
 * Sfeergeluiden : Closed captions samen met visuele ques. Is het een hele harde knal of klein? 
+* Visual sound was niet echt een toevoeging voor Marie. Ze kon zich er weinig bij voorstellen.
+
+### Conclusie
+De eerste test/kennismaking met Marie was erg informatief. Ik ben erachter gekomen dat de huidige closed captions voor film en tv echt veel te veel informatie weglaten. Ik had hier nooit bij stilgestaan. 
+Voor de volgende keer laat ik de 'visual sound' effecten zeker achterwegen en wil ik mij meer gaan focussen op hoe ik meer sfeer met typografie zou kunnen toevoegen. 
 
 
 
