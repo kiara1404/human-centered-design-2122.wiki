@@ -13,6 +13,6 @@ Zij vindt haar werk erg leuk en heeft dus interesses:
 * Sporten
 
 Doordat Marie Doof is, moet zij tv en films kijken met closed captions. Dit is niet altijd even goed en eigenlijk vaker slechter dan dat ze goed zijn.
-Ze gaf aan dat iedereen vaak denkt omdat er ondertiteling gemaakt is voor tv en film dat het wel geregeld is voor dove mensen maar helaas is dit niet het geval. Horende mensen maken de closed captions en geven vaak alleen dialoog aan. Of als er sfeer muziek afgespeeld wordt, wordt dit vaak aangegeven als [MUZIEK] of [ OPZWELLENDE MUZIEK ]. Helaas kan Marie hier niet zoveel mee en gaat er te veel verloren bij een film of programma kijken. 
+Ze gaf aan dat iedereen vaak denkt omdat er ondertiteling gemaakt is voor tv en film dat het wel geregeld is voor dove mensen maar helaas is dit niet het geval. Horende mensen maken de closed captions en geven vaak alleen dialoog aan. Of als er sfeer muziek afgespeeld wordt, wordt dit vaak aangegeven als [MUZIEK] of [ OPZWELLENDE MUZIEK ]. Helaas kan Marie hier niet zoveel mee en gaat er te veel informatie verloren bij een film of programma. 
 
 
