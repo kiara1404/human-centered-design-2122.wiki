@@ -1,6 +1,3 @@
-Marie kwam op de eerste dag van het vak gelijk langs. Hierdoor had ik maar vier uur de tijd om te bedenken wat ik wilde doen. Ik heb toen besloten om deze 'test' meer te gebruiken als kenningsmaking. Ik heb toen wat onderzoek gedaan naar hoe men op dit moment geluid probeert te laten zien voor mensen die dit niet kunnen horen. 
-Ik ben erachter gekomen dat er `visual sound` bestaat. 
-
 ### Gesprek met Marie
 Tijdens het gesprek met Marie vertelde zij dat ze platte tekst erg saai vond en dat er ook weinig emotie naar voren komt. Toen vertelde Justus dat er een boek, House of Leaves, bestaat waarin er heel erg met typografie gespeeld wordt. Hier haal ik dan ook mijn inspiratie uit. 
 Hieronder zie je een bladzijde uit dit boek.     
