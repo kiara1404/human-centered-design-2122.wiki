@@ -3,8 +3,8 @@
 #### [User Scenario]()
 #### Prototyping
 * ##### [Prototype 1](https://github.com/kiara1404/human-centered-design-2122/wiki/Prototype-1)
-* ##### [Prototype 2]()
-* ##### [Prototye 3]()
+* ##### [Prototype 2](https://github.com/kiara1404/human-centered-design-2122/wiki/Prototype-2)
+* ##### [Prototye 3A](https://github.com/kiara1404/human-centered-design-2122/wiki/Prototype-3a)
 
 #### Testing
 * ##### [Test 1](https://github.com/kiara1404/human-centered-design-2122/wiki/Test-1)
