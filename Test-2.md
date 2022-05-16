@@ -11,6 +11,9 @@ Wanneer zij meer sfeer en context mee krijgt in het voorbeeld dat ik gemaakt heb
 #### Waarom wil de gebruiker mijn product gebruiken?
 Omdat ik specifiek voor Marie ontwerp. Ik heb haar geïnterviewd een houd rekening met alles wat zij mij verteld heeft.
 
+## Test
+Deze keer had ik alleen aangegeven dat ik bepaalde captions overdreven geanimeerd had en meer sfeer geluiden heb geprobeerd te beschrijven.
+Marie heeft toen denk wel mijn video tien keer opnieuw afgespeeld. Sommige dingen kwamen goed over, anderen weer wat minder. 
 
 ### Feedback
 * Onderscheid tussen geluidsbeschrijvingen die je kan zien en die je niet kan zien. Als je iets kan zien, is het geluidfragment beschrijven genoeg.
@@ -20,3 +23,5 @@ Omdat ik specifiek voor Marie ontwerp. Ik heb haar geïnterviewd een houd rekeni
 * Als er meerdere mensen in beeld zijn en het is net duidelijk wie wat zegt, de tekst bij de persoon plaatsen.
 
 ### Conclusie
+Na deze tweede test ben ik weer wat wijzer geworden. Het is voor mijzelf ook duidelijker geworden wat Marie graag wil in de captions. Uit de eerste test kwamen eigenlijk meer de problemen voor Marie naar voren en nu werd het duidelijker hoe zij informatie graag zou zien.
+Zoals je hierboven bij de feedback al kon lezen, heb ik iets teveel mijn best gedaan en waren sommige beschrijvingen van geluiden overbodig. Het belangrijkste punt voor mij was dat wanneer Marie handelingen/gebeurtenissen/personen kan zien, dan hoef je niet te beschrijven wat er gebeurd maar is een simpel woord wat dat geluid beschrijft genoeg. Een goed voorbeeld dat ze gaf was toen Groot naar voren liep, dit zag zij, dan zou 'clack clack' voldoende zijn.
