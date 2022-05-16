@@ -1,0 +1,2 @@
+Ik wilde aan de slag gaan met VTT file en deze in HTML inladen. Je kan namelijk in de VTT file bepaalde cues aanpassen/toevoegen/bewerken.
+<video src="https://github.com/kiara1404/human-centered-design-2122/blob/main/img/test1.mp4">
