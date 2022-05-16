@@ -1,5 +1,5 @@
 #### [De opdracht](https://github.com/kiara1404/human-centered-design-2122/wiki/Opdracht-voor-Marie)
-#### [Design principles]()
+#### [Design principles](https://github.com/kiara1404/human-centered-design-2122/wiki/Design-Principles)
 #### [User Scenario](https://github.com/kiara1404/human-centered-design-2122/wiki/User-Scenario)
 ### PROTOTYPING
 * ##### [Prototype 1](https://github.com/kiara1404/human-centered-design-2122/wiki/Prototype-1)
