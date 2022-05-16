@@ -2,6 +2,13 @@
 Marie kwam op de eerste dag van het vak gelijk langs. Hierdoor had ik maar vier uur de tijd om te bedenken wat ik wilde doen. Ik heb toen besloten om deze 'test' meer te gebruiken als kenningsmaking. Ik heb toen wat onderzoek gedaan naar hoe men op dit moment geluid probeert te laten zien voor mensen die dit niet kunnen horen. 
 Ik ben erachter gekomen dat er `visual sound` bestaat. Mijn eerste concept is ook hierop gebaseerd. 
 
+Ik heb vier verschillende manieren van captions gemaakt die ik aan Marie wil laten zien. Ik ben benieuwd of zij een voorkeur heeft:
+ <img src="https://github.com/kiara1404/human-centered-design-2122/blob/main/img/1.jpg" width="500px">
+ <img src="https://github.com/kiara1404/human-centered-design-2122/blob/main/img/2.jpg" width="500px">
+ <img src="https://github.com/kiara1404/human-centered-design-2122/blob/main/img/3.jpg" width="500px">
+ <img src="https://github.com/kiara1404/human-centered-design-2122/blob/main/img/4.jpg" width="500px">
+
+
 ### Gesprek met Marie
 Tijdens het gesprek met Marie vertelde zij dat ze platte tekst erg saai vond en dat er ook weinig emotie naar voren komt. Toen vertelde Justus dat er een boek, House of Leaves, bestaat waarin er heel erg met typografie gespeeld wordt. Hier haal ik dan ook mijn inspiratie uit. 
 Hieronder zie je een bladzijde uit dit boek.     
