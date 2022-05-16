@@ -13,6 +13,7 @@ Een van de belangrijkste punten die naar voren kwamen, is dat het creëren van s
 * Spelen met typografie en tempo. (cadans)
 * Sfeergeluiden : Closed captions samen met visuele ques. Is het een hele harde knal of klein? 
 * Visual sound was niet echt een toevoeging voor Marie. Ze kon zich er weinig bij voorstellen.
+* Als Marie ziet wie er praat, hoeft er geen naam voor de captions te staan.
 
 ### Conclusie
 De eerste test/kennismaking met Marie was erg informatief. Ik ben erachter gekomen dat de huidige closed captions voor film en tv echt veel te veel informatie weglaten. Ik had hier nooit bij stilgestaan. 
